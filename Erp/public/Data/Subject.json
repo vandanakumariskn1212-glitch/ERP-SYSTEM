@@ -1,0 +1,51 @@
+[
+    {
+        "_id":1,
+        "name":"Mathmatics"
+    },
+
+    {
+        "_id":2,
+        "name":"Hindi"
+    },
+
+    {
+        "_id":3,
+        "name":"English"
+    },
+
+    {
+        "_id": 4,
+        "name":"Physice"
+    },
+
+    {
+        "_id": 5,
+        "name":"Chamestry"
+    },
+
+    {
+        "_id": 6,
+        "name":"Biology"
+    },
+
+    {
+        "_id": 7,
+        "name":"History"
+    },
+
+    {
+        "_id": 8,
+        "name":"Computer"
+    },
+
+    {
+        "_id": 9,
+        "name":"DBMS"
+    },
+
+    {
+        "_id": 10,
+        "name":"PHP"
+    }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "name": "mahi",
+    "number": 9876543210,
+    "email": "mahi@gmail.com",
+    "otp": "1234",
+    "role": "SuperAdmin",
+    "token": "dsjkfhsdufh408923904!@#$%^&*(*&^%$#@"
+  },
+  {
+    "id": 2,
+    "name": "arya",
+    "number": 9876543211,
+    "email": "arya@gmail.com",
+    "otp": "4567",
+    "role": "Admin",
+    "token": "dfdfsfdfjfhu48347597&&*^&^(&^IJHgjhgyjtweut"
+  },
+  {
+    "id": 3,
+    "name": "Shyam",
+    "number": 9876543212,
+    "email": "shyam@gmail.com",
+    "otp": "0000",
+    "role": "Teacher",
+    "token": "dfdfsfdfjf%$#@$#vb09hu48347597&&*^&^(&^IJHgjhgyjtweut"
+  },
+  {
+    "id": 4,
+    "name": "RamKumar",
+    "number": 1267891,
+    "email": "rahul@gmail.com",
+    "otp": "4444",
+    "role": "Teacher",
+    "token": "dfdfvghgdfjsfdfjf%$#@$#vb09hu48347597&&*^&^(&^IJHgjhgyjtweut"
+  },
+  {
+    "id": 5,
+    "name": "ShyamKumar",
+    "number": 9876543210,
+    "email": "shyamkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 6,
+    "name": "AmitKumar",
+    "number": 9123456780,
+    "email": "amitkumar@gmail.com",
+    "otp": "0000",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 7,
+    "name": "RohitKumar",
+    "number": 8765432109,
+    "email": "rohitkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 8,
+    "name": "VijayKumar",
+    "number": 9988776655,
+    "email": "vijaykumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 9,
+    "name": "AnilKumar",
+    "number": 9090909090,
+    "email": "anilkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 10,
+    "name": "SunilKumar",
+    "number": 8899776655,
+    "email": "sunilkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 11,
+    "name": "RajKumar",
+    "number": 9345678901,
+    "email": "rajkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 12,
+    "name": "AjayKumar",
+    "number": 9456789012,
+    "email": "ajaykumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  },
+  {
+    "id": 13,
+    "name": "SureshKumar",
+    "number": 9567890123,
+    "email": "sureshkumar@gmail.com",
+    "otp": "",
+    "role": "Teacher",
+    "token": ""
+  }
+]

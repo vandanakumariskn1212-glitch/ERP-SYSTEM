@@ -1,0 +1,254 @@
+[
+  {
+    "_id": 1,
+    "class": "LKG",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Rahul" },
+      { "subject": "English", "teacher": "Ms. Priya" },
+      { "subject": "Math", "teacher": "Mr. Amit" },
+      { "subject": "Drawing", "teacher": "Ms. Neha" },
+      { "subject": "GK", "teacher": "Mr. Suresh" },
+      { "subject": "Computer", "teacher": "Ms. Pooja" },
+      { "subject": "EVS", "teacher": "Mr. Ankit" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 500, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 400, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 100, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 2,
+    "class": "UKG",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Kavita" },
+      { "subject": "English", "teacher": "Mr. Rohit" },
+      { "subject": "Math", "teacher": "Ms. Simran" },
+      { "subject": "Drawing", "teacher": "Mr. Deepak" },
+      { "subject": "GK", "teacher": "Ms. Ritu" },
+      { "subject": "Computer", "teacher": "Mr. Mohit" },
+      { "subject": "EVS", "teacher": "Ms. Anjali" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 600, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 450, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 100, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 3,
+    "class": "1st",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Vikash" },
+      { "subject": "English", "teacher": "Ms. Sneha" },
+      { "subject": "Math", "teacher": "Mr. Karan" },
+      { "subject": "EVS", "teacher": "Ms. Shalini" },
+      { "subject": "GK", "teacher": "Mr. Nitin" },
+      { "subject": "Computer", "teacher": "Ms. Komal" },
+      { "subject": "Drawing", "teacher": "Mr. Raj" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 700, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 500, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 150, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 4,
+    "class": "2nd",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Meena" },
+      { "subject": "English", "teacher": "Mr. Arjun" },
+      { "subject": "Math", "teacher": "Ms. Divya" },
+      { "subject": "EVS", "teacher": "Mr. Sameer" },
+      { "subject": "GK", "teacher": "Ms. Aarti" },
+      { "subject": "Computer", "teacher": "Mr. Vivek" },
+      { "subject": "Drawing", "teacher": "Ms. Nisha" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 800, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 550, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 150, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 5,
+    "class": "3rd",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Manoj" },
+      { "subject": "English", "teacher": "Ms. Jyoti" },
+      { "subject": "Math", "teacher": "Mr. Harish" },
+      { "subject": "Science", "teacher": "Ms. Reena" },
+      { "subject": "GK", "teacher": "Mr. Alok" },
+      { "subject": "Computer", "teacher": "Ms. Sonam" },
+      { "subject": "Drawing", "teacher": "Mr. Pankaj" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 900, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 600, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 200, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 6,
+    "class": "4th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Suman" },
+      { "subject": "English", "teacher": "Mr. Ashish" },
+      { "subject": "Math", "teacher": "Ms. Rani" },
+      { "subject": "Science", "teacher": "Mr. Tarun" },
+      { "subject": "Social Science", "teacher": "Ms. Garima" },
+      { "subject": "Computer", "teacher": "Mr. Lokesh" },
+      { "subject": "GK", "teacher": "Ms. Payal" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1000, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 650, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 200, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 7,
+    "class": "5th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Dinesh" },
+      { "subject": "English", "teacher": "Ms. Swati" },
+      { "subject": "Math", "teacher": "Mr. Ravi" },
+      { "subject": "Science", "teacher": "Ms. Priti" },
+      { "subject": "Social Science", "teacher": "Mr. Rajesh" },
+      { "subject": "Computer", "teacher": "Ms. Tina" },
+      { "subject": "GK", "teacher": "Mr. Yogesh" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1100, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 700, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 250, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 8,
+    "class": "6th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Vandana" },
+      { "subject": "English", "teacher": "Mr. Gaurav" },
+      { "subject": "Math", "teacher": "Ms. Shweta" },
+      { "subject": "Science", "teacher": "Mr. Naveen" },
+      { "subject": "Social Science", "teacher": "Ms. Seema" },
+      { "subject": "Computer", "teacher": "Mr. Akash" },
+      { "subject": "Sanskrit", "teacher": "Ms. Mamta" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1200, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 800, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 300, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 9,
+    "class": "7th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Sanjay" },
+      { "subject": "English", "teacher": "Ms. Preeti" },
+      { "subject": "Math", "teacher": "Mr. Varun" },
+      { "subject": "Science", "teacher": "Ms. Shikha" },
+      { "subject": "Social Science", "teacher": "Mr. Dev" },
+      { "subject": "Computer", "teacher": "Ms. Monika" },
+      { "subject": "Sanskrit", "teacher": "Mr. Ramesh" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1300, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 850, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 300, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 10,
+    "class": "8th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Kiran" },
+      { "subject": "English", "teacher": "Mr. Abhishek" },
+      { "subject": "Math", "teacher": "Ms. Neelam" },
+      { "subject": "Science", "teacher": "Mr. Kapil" },
+      { "subject": "Social Science", "teacher": "Ms. Poonam" },
+      { "subject": "Computer", "teacher": "Mr. Sunil" },
+      { "subject": "Sanskrit", "teacher": "Ms. Rachna" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1400, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 900, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 350, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 11,
+    "class": "9th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Ajay" },
+      { "subject": "English", "teacher": "Ms. Shreya" },
+      { "subject": "Math", "teacher": "Mr. Manish" },
+      { "subject": "Science", "teacher": "Ms. Nidhi" },
+      { "subject": "Social Science", "teacher": "Mr. Pradeep" },
+      { "subject": "Computer", "teacher": "Ms. Isha" },
+      { "subject": "Sanskrit", "teacher": "Mr. Hemant" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1500, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 1000, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 400, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 12,
+    "class": "10th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Anu" },
+      { "subject": "English", "teacher": "Mr. Sumit" },
+      { "subject": "Math", "teacher": "Ms. Riya" },
+      { "subject": "Science", "teacher": "Mr. Atul" },
+      { "subject": "Social Science", "teacher": "Ms. Seema" },
+      { "subject": "Computer", "teacher": "Mr. Akhil" },
+      { "subject": "Sanskrit", "teacher": "Ms. Jyoti" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 1600, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 1100, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 450, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 13,
+    "class": "11th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Mr. Akash" },
+      { "subject": "English", "teacher": "Ms. Priya" },
+      { "subject": "Physics", "teacher": "Mr. Rohit" },
+      { "subject": "Chemistry", "teacher": "Ms. Neha" },
+      { "subject": "Mathematics", "teacher": "Mr. Amit" },
+      { "subject": "Computer Science", "teacher": "Ms. Pooja" },
+      { "subject": "Physical Education", "teacher": "Mr. Suresh" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 2000, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 1500, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 500, "PaymentType": "one Time" }
+    ]
+  },
+  {
+    "_id": 14,
+    "class": "12th",
+    "subject": [
+      { "subject": "Hindi", "teacher": "Ms. Kavita" },
+      { "subject": "English", "teacher": "Mr. Vivek" },
+      { "subject": "Physics", "teacher": "Ms. Simran" },
+      { "subject": "Chemistry", "teacher": "Mr. Deepak" },
+      { "subject": "Mathematics", "teacher": "Ms. Anjali" },
+      { "subject": "Computer Science", "teacher": "Mr. Mohit" },
+      { "subject": "Physical Education", "teacher": "Ms. Ritu" }
+    ],
+    "Fee": [
+      { "FeeType": "Admission Fee", "Amount": 2500, "PaymentType": "one Time" },
+      { "FeeType": "Tuition Fee", "Amount": 1800, "PaymentType": "Monthly" },
+      { "FeeType": "Exam Fee", "Amount": 600, "PaymentType": "one Time" }
+    ]
+  }
+]

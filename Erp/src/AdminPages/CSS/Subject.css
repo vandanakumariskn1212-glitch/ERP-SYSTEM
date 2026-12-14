@@ -1,0 +1,38 @@
+.subjectbody{
+    width: 90%;
+    justify-content: space-evenly;
+    display: flex;
+    align-items: center;
+}
+.subjectbody > button{
+    border: none;
+    padding: 10px 20px;
+    background-color: #0B3D78;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+}
+.subjectbody >input{
+    padding: 10px 15px;
+    width: 70%;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.table{
+    margin-top: 70px;
+    width: 90%;
+    border: 2px solid black;
+    text-align: center;
+}
+.sub-edit-btn{
+    background-color: #0B3D78;
+    border-radius: 5px;
+    width: 20%;
+    border: none;
+    color: white;
+    margin-right: 10px;
+    padding-bottom: 5px;
+}
+.aaa{
+    background-color: red;
+}

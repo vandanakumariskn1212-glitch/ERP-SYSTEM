@@ -1,0 +1,17 @@
+.student-heder{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.student-heder >input{
+    width: 40%;
+}
+.sub-edit-btnff{
+    /* padding: 5px; */
+    height: 60%;
+    width: 50%;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
